@@ -1,5 +1,5 @@
 // ファイルを差し替えたら、下の VERSION を変えること
-const VERSION = 'ice-med-bff02d15-5';
+const VERSION = 'ice-med-bff02d15-6';
 const ASSETS = ['./', './index.html', './zxing-reader.js', './zxing_reader.wasm', './manifest.webmanifest', './icon-192.png', './icon-512.png', './icon-maskable.png', './apple-touch-icon.png'];
 
 self.addEventListener('install', e => {
